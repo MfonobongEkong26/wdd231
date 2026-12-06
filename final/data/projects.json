@@ -1,0 +1,124 @@
+
+[
+  {
+    "id": 1,
+    "name": "Three-Storey Hotel Building",
+    "type": "Hotel Construction",
+    "location": "Uyo, Akwa Ibom State, Nigeria",
+    "status": "Completed Project",
+    "image": "images/uyo-hotel.jpg",
+    "description": "Construction of a three-storey hotel building by Serverbase Engineering Limited."
+  },
+  {
+    "id": 2,
+    "name": "Modern Residential Building",
+    "type": "Residential Construction",
+    "location": "Sample Location, Nigeria",
+    "status": "Sample Concept",
+    "description": "A proposed modern residential building designed for comfortable family living."
+  },
+  {
+    "id": 3,
+    "name": "Commercial Office Complex",
+    "type": "Commercial Construction",
+    "location": "Sample Location, Nigeria",
+    "status": "Sample Concept",
+    "description": "A conceptual office complex with functional workspaces and modern facilities."
+  },
+  {
+    "id": 4,
+    "name": "Shopping Centre Development",
+    "type": "Commercial Construction",
+    "location": "Sample Location, Nigeria",
+    "status": "Sample Concept",
+    "description": "A proposed shopping centre with retail spaces and customer parking."
+  },
+  {
+    "id": 5,
+    "name": "Modern School Building",
+    "type": "Institutional Construction",
+    "location": "Sample Location, Nigeria",
+    "status": "Sample Concept",
+    "description": "A conceptual school facility with classrooms and administrative spaces."
+  },
+  {
+    "id": 6,
+    "name": "Healthcare Facility",
+    "type": "Healthcare Construction",
+    "location": "Sample Location, Nigeria",
+    "status": "Sample Concept",
+    "description": "A proposed healthcare building designed to support patient care and staff operations."
+  },
+  {
+    "id": 7,
+    "name": "Road Improvement Project",
+    "type": "Civil Engineering",
+    "location": "Sample Location, Nigeria",
+    "status": "Sample Concept",
+    "description": "A conceptual road improvement project involving surface upgrades and drainage."
+  },
+  {
+    "id": 8,
+    "name": "Residential Estate Development",
+    "type": "Estate Development",
+    "location": "Sample Location, Nigeria",
+    "status": "Sample Concept",
+    "description": "A proposed residential estate with housing units and supporting infrastructure."
+  },
+  {
+    "id": 9,
+    "name": "Hotel Renovation",
+    "type": "Renovation",
+    "location": "Sample Location, Nigeria",
+    "status": "Sample Concept",
+    "description": "A sample hotel renovation concept focused on improving guest facilities."
+  },
+  {
+    "id": 10,
+    "name": "Industrial Warehouse",
+    "type": "Industrial Construction",
+    "location": "Sample Location, Nigeria",
+    "status": "Sample Concept",
+    "description": "A proposed warehouse with storage space and goods-handling facilities."
+  },
+  {
+    "id": 11,
+    "name": "Bridge Infrastructure",
+    "type": "Civil Engineering",
+    "location": "Sample Location, Nigeria",
+    "status": "Sample Concept",
+    "description": "A conceptual bridge infrastructure project designed to improve connectivity."
+  },
+  {
+    "id": 12,
+    "name": "Apartment Development",
+    "type": "Residential Construction",
+    "location": "Sample Location, Nigeria",
+    "status": "Sample Concept",
+    "description": "A proposed multi-unit apartment development for urban accommodation."
+  },
+  {
+    "id": 13,
+    "name": "Office Interior Upgrade",
+    "type": "Renovation",
+    "location": "Sample Location, Nigeria",
+    "status": "Sample Concept",
+    "description": "A sample office improvement concept involving interior layout and finishes."
+  },
+  {
+    "id": 14,
+    "name": "Community Centre",
+    "type": "Institutional Construction",
+    "location": "Sample Location, Nigeria",
+    "status": "Sample Concept",
+    "description": "A proposed community facility for meetings, activities, and public events."
+  },
+  {
+    "id": 15,
+    "name": "Drainage Infrastructure",
+    "type": "Civil Engineering",
+    "location": "Sample Location, Nigeria",
+    "status": "Sample Concept",
+    "description": "A conceptual drainage system designed to improve stormwater management."
+  }
+]

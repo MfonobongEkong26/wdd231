@@ -1,0 +1,471 @@
+
+/* Serverbase Engineering Limited
+   Mobile-first styles
+*/
+
+:root {
+    --navy: #1F2937;
+    --orange: #F59E0B;
+    --white: #FFFFFF;
+    --light-gray: #F3F4F6;
+    --text: #374151;
+    --heading-font: "Roboto Slab", Georgia, serif;
+    --body-font: "Roboto", Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--body-font);
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
+    color: var(--navy);
+    line-height: 1.25;
+}
+
+a {
+    color: var(--navy);
+    text-decoration: none;
+}
+
+a:hover {
+    color: #B45309;
+}
+
+header {
+    background: var(--navy);
+    color: var(--white);
+    padding: 1rem;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.site-brand {
+    color: var(--white);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.7rem;
+    line-height: 1.3;
+    text-decoration: none;
+}
+
+.company-logo {
+    display: block;
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    object-fit: contain;
+    visibility: visible;
+    opacity: 1;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-family: var(--heading-font);
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.brand-subtitle {
+    font-size: 0.8rem;
+}
+
+.menu-button {
+    background: transparent;
+    color: var(--white);
+    border: 2px solid var(--orange);
+    border-radius: 5px;
+    padding: 0.35rem 0.7rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.navigation {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 0.5rem;
+    padding-top: 1rem;
+}
+
+.navigation.open {
+    display: flex;
+}
+
+.navigation a {
+    color: var(--white);
+    padding: 0.65rem;
+    border-radius: 4px;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    background: var(--orange);
+    color: var(--navy);
+}
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    padding: 2rem 1.25rem;
+    background: linear-gradient(120deg, #1F2937, #475569);
+    color: var(--white);
+}
+
+.hero-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    color: var(--white);
+    font-size: clamp(2rem, 7vw, 3.5rem);
+    margin: 0.5rem 0 1rem;
+}
+
+.hero p {
+    max-width: 600px;
+}
+
+.eyebrow {
+    color: var(--orange);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.85rem;
+}
+
+.button {
+    display: inline-block;
+    background: var(--orange);
+    color: var(--navy);
+    padding: 0.8rem 1.3rem;
+    margin-top: 1rem;
+    border-radius: 5px;
+    font-weight: 700;
+}
+
+.button:hover {
+    background: var(--white);
+    color: var(--navy);
+}
+
+.section-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 1.25rem;
+}
+
+.welcome h2,
+.services-preview h2,
+.call-to-action h2 {
+    font-size: 1.8rem;
+}
+
+.text-link {
+    display: inline-block;
+    font-weight: 700;
+    margin-top: 0.5rem;
+    text-decoration: underline;
+}
+
+.services-preview {
+    background: var(--light-gray);
+}
+
+.section-intro {
+    max-width: 650px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    margin: 2rem 0;
+}
+
+.service-card {
+    background: var(--white);
+    padding: 1.5rem;
+    border-left: 4px solid var(--orange);
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+}
+
+.service-card h3 {
+    margin-top: 0;
+}
+
+.call-to-action {
+    text-align: center;
+}
+
+footer {
+    background: var(--navy);
+    color: var(--white);
+    padding: 2rem 1.25rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+footer h2 {
+    color: var(--white);
+    font-size: 1.3rem;
+}
+
+footer a {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+footer a:hover {
+    color: var(--orange);
+}
+
+:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 3px;
+}
+
+
+/* Inner page banner */
+
+.page-banner {
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 2rem 1.25rem;
+    margin: 0;
+}
+.page-banner h1 {
+    color: var(--white);
+    font-size: 2.2rem;
+    margin: 0.5rem 0;
+}
+
+.page-banner p:not(.eyebrow) {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* Projects page */
+
+#project-filter {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 0.75rem;
+    margin: 0.5rem 0 1.5rem;
+    border: 1px solid #9CA3AF;
+    border-radius: 5px;
+    background: var(--white);
+    color: var(--text);
+}
+
+#project-count {
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.project-card {
+    background: var(--white);
+    border: 1px solid #D1D5DB;
+    border-top: 5px solid var(--orange);
+    border-radius: 6px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+}
+
+.project-card h3 {
+    margin-top: 0.5rem;
+}
+
+.project-status {
+    display: inline-block;
+    background: var(--light-gray);
+    color: var(--navy);
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.project-actions button {
+    cursor: pointer;
+    border: 0;
+    border-radius: 5px;
+    padding: 0.7rem 1rem;
+    font-weight: 700;
+}
+
+.details-button {
+    background: var(--orange);
+    color: var(--navy);
+}
+
+.favorite-button {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.project-actions button:hover {
+    opacity: 0.85;
+}
+
+/* Project details dialog */
+
+#project-dialog {
+    width: min(90%, 550px);
+    max-height: 85vh;
+    overflow-y: auto;
+    border: 2px solid var(--orange);
+    border-radius: 8px;
+    padding: 0;
+    color: var(--text);
+}
+
+#project-dialog::backdrop {
+    background: rgb(0 0 0 / 65%);
+}
+
+.dialog-content {
+    position: relative;
+    padding: 2rem;
+}
+
+.dialog-close {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.75rem;
+    background: var(--navy);
+    color: var(--white);
+    border: 0;
+    border-radius: 4px;
+    padding: 0.25rem 0.7rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+#dialog-title {
+    padding-right: 2rem;
+}
+
+
+/* Contact form */
+
+.contact-section {
+    max-width: 850px;
+}
+
+.contact-form {
+    display: grid;
+    gap: 1.25rem;
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: var(--light-gray);
+    border-radius: 8px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.form-group label {
+    color: var(--navy);
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #9CA3AF;
+    border-radius: 5px;
+    background: var(--white);
+    color: var(--text);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 3px solid var(--orange);
+    outline-offset: 2px;
+}
+
+.form-submit {
+    border: none;
+    cursor: pointer;
+    font-family: var(--body-font);
+}
+
+.submission-summary {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: var(--light-gray);
+    border-left: 5px solid var(--orange);
+    border-radius: 5px;
+}
+
+.submission-summary dt {
+    margin-top: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.submission-summary dd {
+    margin: 0.25rem 0 0;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}

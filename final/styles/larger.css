@@ -1,0 +1,107 @@
+
+/* Larger screen styles */
+
+@media screen and (min-width: 768px) {
+    .header-content {
+        flex-wrap: nowrap;
+    }
+
+    .menu-button {
+        display: none;
+    }
+
+    .navigation {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-end;
+        width: auto;
+        padding-top: 0;
+        gap: 0.75rem;
+    }
+
+    .navigation a {
+        padding: 0.65rem 1rem;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 3rem 2rem;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero h1 {
+        max-width: 750px;
+    }
+
+    .welcome {
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+    }
+
+    .welcome h2 {
+        font-size: 2.3rem;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .services-preview h2,
+    .call-to-action h2 {
+        font-size: 2.2rem;
+    }
+
+    .footer-content {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 1rem 3rem;
+        align-items: start;
+    }
+
+    .footer-links {
+        justify-content: flex-end;
+    }
+}
+
+@media screen and (min-width: 1100px) {
+    .hero {
+        min-height: 620px;
+    }
+
+    .hero-content {
+        padding-left: 2rem;
+    }
+}
+
+
+/* Responsive project layout */
+
+@media screen and (min-width: 768px) {
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (min-width: 1100px) {
+    .project-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+/* Larger screen contact form */
+
+@media screen and (min-width: 768px) {
+    .contact-form {
+        padding: 2.5rem;
+    }
+
+    .form-submit {
+        justify-self: start;
+        min-width: 180px;
+    }
+}
