@@ -147,13 +147,18 @@ header {
 }
 
 .eyebrow {
-    color: var(--orange);
+    color: #8A4B00;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.08em;
     font-size: 0.85rem;
 }
 
+/* Keep the brighter orange on dark backgrounds */
+.hero .eyebrow,
+.page-banner .eyebrow {
+    color: var(--orange);
+}
 .button {
     display: inline-block;
     background: var(--orange);
